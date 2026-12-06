@@ -1,4 +1,4 @@
-SEMAKAN PENTAKSIRAN MURID — SMAKK
+SEMAKAN PENTAKSIRAN MURID — SEKOLAH MENENGAH AGAMA KUALA KLAWANG
 
 TETAPAN YANG TELAH DIKEMAS KINI
 Folder Drive: 1xtPSx6MZ-TBOOkZbbgn3Mmi3qPsNJ8BA
@@ -24,12 +24,12 @@ Web App: https://script.google.com/macros/s/AKfycbyuihv6GTVtZdA_TGKJXZelcr4EVAco
 - Jika polisi akaun sekolah menyekat pilihan Anyone, pentadbir Google Workspace
   perlu menyemak tetapan akses Web App untuk kegunaan tanpa log masuk.
 - Buka URL /exec. Ia sepatutnya memaparkan JSON dengan status success
-  dan versi smakk-1.0. Ralat 'Script function not found: doGet' sepatutnya hilang.
+  dan versi sma-kuala-klawang-1.0. Ralat 'Script function not found: doGet' sepatutnya hilang.
 
 3. KEMAS KINI LAMAN SISTEM
 - Gantikan index.html pada hos/GitHub dengan fail index.html baharu.
 - Reka bentuk asal dikekalkan. Nama sekolah, lencana, ikon dan URL Web App
-  telah dikemas kini untuk SMAKK.
+  telah dikemas kini untuk SEKOLAH MENENGAH AGAMA KUALA KLAWANG.
 - ID folder dikonfigurasi dalam Code.gs, bukan dalam index.html.
 - HTML tidak perlu dimasukkan ke Apps Script; ia boleh kekal pada hos asal.
 

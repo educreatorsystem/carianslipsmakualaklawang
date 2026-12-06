@@ -1,5 +1,5 @@
 /**
- * SEMAKAN PENTAKSIRAN MURID — SMAKK
+ * SEMAKAN PENTAKSIRAN MURID — SEKOLAH MENENGAH AGAMA KUALA KLAWANG
  * Serasi dengan index.html: GET ?action=search&q=NO_KP
  * Nama PDF: NoKP_JenisPentaksiran_Tahun.pdf atau NoKP.pdf
  * Deploy sebagai Web app: Execute as Me; Who has access Anyone.
@@ -8,7 +8,7 @@ const CONFIG = Object.freeze({
   FOLDER_ID: '1xtPSx6MZ-TBOOkZbbgn3Mmi3qPsNJ8BA',
   INCLUDE_SUBFOLDERS: true,
   TIME_ZONE: 'Asia/Kuala_Lumpur',
-  VERSION: 'smakk-1.0'
+  VERSION: 'sma-kuala-klawang-1.0'
 });
 
 function doGet(e) {
@@ -18,7 +18,7 @@ function doGet(e) {
   if (!action || action === 'ping') {
     return jsonResponse_({
       status: 'success',
-      message: 'Web App Semakan Pentaksiran Murid SMAKK aktif.',
+      message: 'Web App Semakan Pentaksiran Murid SEKOLAH MENENGAH AGAMA KUALA KLAWANG aktif.',
       version: CONFIG.VERSION
     });
   }
