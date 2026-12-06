@@ -1,0 +1,54 @@
+SEMAKAN PENTAKSIRAN MURID — SMAKK
+
+TETAPAN YANG TELAH DIKEMAS KINI
+Folder Drive: 1xtPSx6MZ-TBOOkZbbgn3Mmi3qPsNJ8BA
+Lencana: https://iili.io/oxTmnkl.md.png
+Web App: https://script.google.com/macros/s/AKfycbyuihv6GTVtZdA_TGKJXZelcr4EVAcoZbHCsvm4LfiRUOu1PGWra31pBPixkxBAwxXohw/exec
+
+1. KEMAS KINI APPS SCRIPT
+- Buka projek Apps Script yang menggunakan URL Web App di atas.
+- Gantikan keseluruhan kod lama dalam Code.gs dengan kod baharu yang diberi.
+- Jika terdapat fail .gs lain dengan fungsi doGet atau tetapan CONFIG yang sama,
+  buang atau namakan semula definisi lama supaya tidak bertindih.
+- Simpan. Pilih fungsi semakKonfigurasi dan klik Run.
+- Benarkan akses Google Drive menggunakan akaun pemilik deployment.
+  Akaun ini mesti boleh membaca folder dan PDF yang digunakan.
+
+2. KEMAS KINI DEPLOYMENT SEDIA ADA
+- Klik Deploy > Manage deployments.
+- Pilih deployment Web App yang URL-nya sama seperti di atas.
+- Klik ikon pensel (Edit), kemudian Version > New version.
+- Execute as: Me.
+- Who has access: Anyone.
+- Klik Deploy. Kemas kini deployment sedia ada untuk mengekalkan URL yang diberi.
+- Jika polisi akaun sekolah menyekat pilihan Anyone, pentadbir Google Workspace
+  perlu menyemak tetapan akses Web App untuk kegunaan tanpa log masuk.
+- Buka URL /exec. Ia sepatutnya memaparkan JSON dengan status success
+  dan versi smakk-1.0. Ralat 'Script function not found: doGet' sepatutnya hilang.
+
+3. KEMAS KINI LAMAN SISTEM
+- Gantikan index.html pada hos/GitHub dengan fail index.html baharu.
+- Reka bentuk asal dikekalkan. Nama sekolah, lencana, ikon dan URL Web App
+  telah dikemas kini untuk SMAKK.
+- ID folder dikonfigurasi dalam Code.gs, bukan dalam index.html.
+- HTML tidak perlu dimasukkan ke Apps Script; ia boleh kekal pada hos asal.
+
+4. NAMA FAIL PDF
+- Format: NoKP_JenisPentaksiran_Tahun.pdf
+  Contoh rekaan: 140101010001_UASA_2026.pdf
+  Contoh rekaan: 140101010001_PBD_2026.pdf
+- Nama NoKP.pdf juga disokong.
+- ID mesti berada sebelum tanda garis bawah (_) pertama.
+- Huruf besar/kecil, sengkang, titik dan ruang pada ID diseragamkan.
+- Sistem mencari PDF di dalam folder utama dan subfolder.
+- Satu murid boleh mempunyai beberapa slip pentaksiran.
+- Fail asal tidak diubah nama atau diubah kebenaran perkongsiannya oleh kod ini.
+- Pratonton dan muat turun tertakluk kepada kebenaran fail Google Drive.
+  Jika pengguna diminta log masuk, semak tetapan perkongsian PDF berkaitan.
+
+PENGESAHAN
+- Sintaks JavaScript dan kontrak respons frontend/backend telah disemak.
+- Carian diuji secara setempat dengan simulasi Google Drive: padanan tepat ID,
+  berbilang slip, subfolder, ID berhuruf, tiada rekod dan ralat akses.
+- Kod baharu belum dipasang pada akaun Apps Script Yani. Ujian sebenar PDF
+  perlu dibuat selepas deployment dikemas kini.
